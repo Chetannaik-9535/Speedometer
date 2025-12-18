@@ -1,0 +1,82 @@
+/* Write your CSS here */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0px;
+}
+
+.Speedometer-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #07080c;
+  background-size: cover;
+  height: 100vh;
+  padding: 15px;
+}
+
+.heading {
+  font-family: 'Roboto';
+  font-size: 37px;
+  color: #ffffff;
+  font-weight: bold;
+  font-style: italic;
+  padding: 10px;
+}
+
+.image {
+  width: 45vw;
+  padding: 10px;
+}
+
+.desctiption {
+  font-family: 'Roboto';
+  font-size: 20px;
+  color: pink;
+  font-weight: bold;
+  font-style: normal;
+  padding: 10px;
+}
+
+.warning {
+  font-family: 'Roboto';
+  font-size: 15px;
+  color: #cbd5e1;
+  font-weight: bold;
+  font-style: normal;
+  padding: 10px;
+}
+
+.Accelerate-button {
+  background-color: #0b69ff;
+  background-size: cover;
+  height: 40px;
+  width: 90px;
+  border-radius: 10px;
+  border: 0px;
+  text-align: center;
+  color: #ffffff;
+  font-family: 'Roboto';
+  font-size: 10px;
+  font-weight: bold;
+  margin: 15px;
+}
+
+.Applybrake-button {
+  background-color: transparent;
+  background-size: cover;
+  height: 40px;
+  width: 90px;
+  border-radius: 10px;
+  border: 3px solid #cbd5e1;
+  text-align: center;
+  color: #ffffff;
+  font-family: 'Roboto';
+  font-size: 10px;
+  font-weight: bold;
+  margin: 15px;
+}
